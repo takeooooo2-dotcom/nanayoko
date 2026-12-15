@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Webエンジニアのポートフォリオ。フロントエンド・バックエンドの開発経験と制作実績を紹介します。">
+  <title>Web Engineer | Portfolio</title>
+  <style>
+    :root { color-scheme: light; --text:#24292f; --muted:#656d76; --line:#d8dee4; --link:#0969da; --code:#f6f8fa; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; background:#fff; color:var(--text);
+      font:15px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI", "Noto Sans JP", sans-serif;
+    }
+    a { color:var(--link); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .page { width:min(760px, calc(100% - 40px)); margin:0 auto; padding:44px 0 56px; }
+    header { margin-bottom:34px; }
+    .repo { color:var(--muted); font-size:13px; margin-bottom:20px; }
+    h1 { font-size:30px; line-height:1.3; margin:0 0 8px; font-weight:650; letter-spacing:-.03em; }
+    .subtitle { color:var(--muted); margin:0; }
+    nav { display:flex; flex-wrap:wrap; gap:8px 18px; padding:14px 0; margin-top:22px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); font-size:13px; }
+    section { margin-top:34px; }
+    h2 { font-size:21px; line-height:1.4; margin:0 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line); font-weight:650; letter-spacing:-.02em; }
+    h3 { font-size:16px; margin:20px 0 5px; font-weight:650; }
+    p { margin:8px 0 12px; }
+    ul { padding-left:23px; margin:8px 0 14px; }
+    li { padding-left:2px; margin:3px 0; }
+    code { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.88em; background:var(--code); padding:.18em .4em; border-radius:5px; }
+    .muted { color:var(--muted); font-size:13px; }
+    .work { padding:5px 0 13px; border-bottom:1px solid #eef0f2; }
+    .work:last-child { border-bottom:0; }
+    .work h3 { margin-top:13px; }
+    .period { color:var(--muted); font-size:13px; margin-bottom:3px; }
+    .company { font-weight:650; }
+    .footer { border-top:1px solid var(--line); margin-top:42px; padding-top:16px; color:var(--muted); font-size:12px; }
+    @media (max-width:520px) {
+      .page { width:calc(100% - 32px); padding-top:28px; }
+      h1 { font-size:26px; }
+      h2 { font-size:19px; }
+      body { font-size:14px; }
+      nav { gap:7px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header id="top">
+      <div class="repo">portfolio / README.md</div>
+      <h1>Web Engineer</h1>
+      <p class="subtitle">Frontend / Backend Developer</p>
+      <p>Webサイト制作から業務システム開発まで、フロントエンド・バックエンドの両方に携わってきました。画面の実装だけでなく、データベースやシステム全体の動きを意識した開発を大切にしています。</p>
+      <nav aria-label="ページ内リンク">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#works">Works</a>
+        <a href="#experience">Experience</a>
+      </nav>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Web制作会社でフロントエンドエンジニアとしてキャリアをスタートし、HTML・CSS・JavaScriptを用いたWebサイトの構築・改修を経験。その後、PHPを用いた管理画面の改修や機能追加、API連携など、バックエンド領域にも担当範囲を広げてきました。</p>
+      <p>現職では住宅オプション追加サービスの開発や既存システムの運用・改善を担当。MySQLを用いたデータベース設計やマイグレーションも経験しています。</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <h3>Frontend</h3>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>React</code> <code>TypeScript</code> <code>Vue</code></p>
+      <h3>Backend</h3>
+      <p><code>PHP</code> <code>Laravel</code> <code>API連携</code></p>
+      <h3>Database / Tools</h3>
+      <p><code>MySQL</code> <code>Git</code> <code>GitLab</code></p>
+      <p class="muted">※実務での使用範囲・経験年数は、応募先に合わせて詳細を追記予定です。</p>
+    </section>
+
+    <section id="works">
+      <h2>Works</h2>
+      <p class="muted">株式会社スナイプ在籍時にフロントエンドを担当したWebサイトです。</p>
+
+      <article class="work">
+        <h3>01. TB BREW</h3>
+        <p>ブランド・サービスサイトのフロントエンド実装</p>
+        <p><a href="https://tbbrew.net/" target="_blank" rel="noopener noreferrer">https://tbbrew.net/ ↗</a></p>
+      </article>
+
+      <article class="work">
+        <h3>02. 株式会社ユカリエ</h3>
+        <p>コーポレートサイトのフロントエンド実装</p>
+        <p><a href="https://www.yukarie.co.jp/" target="_blank" rel="noopener noreferrer">https://www.yukarie.co.jp/ ↗</a></p>
+      </article>
+
+      <article class="work">
+        <h3>03. toolbox STORIES</h3>
+        <p>記事・コンテンツサイトのフロントエンド実装</p>
+        <p><a href="https://www.r-toolbox.jp/stories/" target="_blank" rel="noopener noreferrer">https://www.r-toolbox.jp/stories/ ↗</a></p>
+      </article>
+
+      <article class="work">
+        <h3>04. カリアゲ</h3>
+        <p>サービスサイトのフロントエンド実装</p>
+        <p><a href="https://www.kariage.tokyo/" target="_blank" rel="noopener noreferrer">https://www.kariage.tokyo/ ↗</a></p>
+      </article>
+      <p class="muted">※各案件の具体的な担当工程・使用技術は、確認後に追記します。</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="period">2023.02 — Present</div>
+      <div class="company">株式会社トレファクテクノロジーズ</div>
+      <p>フロントエンド・バックエンドエンジニア</p>
+      <ul>
+        <li>Webサイトのコーディング</li>
+        <li>管理画面の改修・運用、機能追加</li>
+        <li>住宅オプション追加サービスの開発</li>
+        <li>MySQLを用いたデータベース設計・マイグレーション</li>
+        <li>既存システムの運用・改善</li>
+      </ul>
+
+      <div class="period">2022.01 — 2023.01</div>
+      <div class="company">株式会社スナイプ</div>
+      <p>フロントエンドエンジニア</p>
+      <ul>
+        <li>HTML・CSS・JavaScriptを用いたWebサイトのコーディング</li>
+        <li>企業・ブランド・サービスサイトのフロントエンド実装</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Strengths</h2>
+      <ul>
+        <li>フロントエンドとバックエンドの両方の実務経験</li>
+        <li>新規機能開発から既存システムの改修・運用まで対応</li>
+        <li>データベース設計・マイグレーションを含めた開発経験</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <a href="#top">Back to top ↑</a>
+      <div>© Web Engineer Portfolio</div>
+    </footer>
+  </main>
+</body>
+</html>
